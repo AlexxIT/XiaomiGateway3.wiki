@@ -1,5 +1,3 @@
-# XiaomiGateway3 wiki!
-
 ## Solder UART
 
 1. Open Gateway
