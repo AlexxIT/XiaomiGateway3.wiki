@@ -14,7 +14,7 @@ If you have bad firmware from the factory - it does not work.
 
 <img src="https://user-images.githubusercontent.com/511909/98268507-a8f6b880-1f9d-11eb-80f6-3ae2bee27c5e.png" width="640">
 
-3. Connect adapter to USB. UART setting: 38400 8n1, disable flow control
+3. Connect adapter to USB. UART setting: 38400 8n1, disable flow control (rts/cts)
 
 4. Power gateway with build-in USB power
 
