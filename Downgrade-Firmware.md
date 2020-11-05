@@ -1,5 +1,9 @@
 Original authors [@serrj-sv](https://github.com/serrj-sv) and [@rezmus](https://github.com/rezmus).
 
+Works only if the previous firmware was with an open Telnet.  
+If you upgraded twice to a bad firmware, it does not work.  
+If you have bad firmware from the factory - it does not work.
+
 ## Solder UART
 
 1. Open Gateway
