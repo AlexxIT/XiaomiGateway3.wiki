@@ -1,8 +1,8 @@
 Original authors [@serrj-sv](https://github.com/serrj-sv) and [@rezmus](https://github.com/rezmus). Discuss [here](https://github.com/AlexxIT/XiaomiGateway3/issues/87).
 
-Works only if the previous firmware was with an open Telnet.  
-If you upgraded twice to a bad firmware, it does not work.  
-If you have bad firmware from the factory - it does not work.  
+Gateway keeps the previous firmware before the update and you can be loaded from it.  
+If you update twice to a bad firmware, this method does not work.  
+If you have bad firmware from the factory - this method does not work.  
 
 ## Solder UART
 
@@ -17,6 +17,68 @@ If you have bad firmware from the factory - it does not work.
 3. Connect adapter to USB. UART setting: 38400 8n1, disable flow control (rts/cts)
 
 4. Power gateway with build-in USB power
+
+5. Сheck if boot is OK and there are no artifacts in console. If there are artifacts - check the wires, change the USB UART.
+
+## Go to bootloader
+
+1. Turn off gateway power
+
+2. Connect TP17 to ground (example USB case)
+
+<img src="https://user-images.githubusercontent.com/511909/98276900-b749d200-1fa7-11eb-882d-4215f60a0838.png" width="640">
+
+3. Power gateway with build-in USB power
+
+4. Remove TP17/GND wire after `<realtek>` shows in console.
+
+## Switch boot to old firmware
+
+1. Enable flash
+
+`<RealTek>snwbi`
+
+2. Read boot_info to from nand to memory
+
+`<RealTek>snwbrecc a0000000 140 40`
+
+3. Display boot_info in memory
+
+`<RealTek>db a0000000 40`
+
+```
+ [Addr]   .0 .1 .2 .3 .4 .5 .6 .7 .8 .9 .A .B .C .D .E .F
+A0000000: 7C 91 00 00 E4 58 01 01 01 01 00 20 EC 04 C8 CF     |....X..... ....
+A0000010: 00 00 20 EC 04 CB 19 00 00 82 80 04 62 C6 00 00     .. .........b...
+A0000020: 9A 40 04 72 E8 00 00 00 01 31 2E 30 2E 32 2E 30     .@.r.....1.0.2.0
+A0000030: 30 35 00 00 00 00 00 FF FF FF FF FF FF FF FF FF     05..............
+```
+
+4. Copy first line to [this calculator](https://jsfiddle.net/AlexxIT/fv51yjop):
+
+`7C 91 00 00 E4 58 01 01 01 01 00 20 EC 04 C8 CF`
+
+It should change 6 bytes:
+
+`__ __ __ __ XX XX YY YY YY YY __ __ __ __ __ __`
+
+5. Paste response from calculator:
+
+`<RealTek>eb a000000 7C 91 00 00 E6 5A 00 00 00 00 00 20 EC 04 C8 CF`
+
+6. Check changes. Repeat step 3. The first line should be changed
+
+7. ???
+
+`<RealTek>snwbeb 140`
+
+8. Write boot_info from memory to nand
+
+`<RealTek>snwbwecc A0000000 140 40`
+
+9. Reboot gateway (power off/on)
+
+Gateway should starts with previous firmware.
 
 ## Useful links
 
