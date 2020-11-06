@@ -28,6 +28,4 @@ Same step from [this instruction](https://github.com/AlexxIT/XiaomiGateway3/wiki
 
 5. Also paste gateway MAC-address (from router or Mi Home application).
 
-6. Wait for answer with your password for Telnet.
-
-7. Disable Telnet password on gateway...
+6. Wait for answer with your password for Telnet (no public algorithm for decode).
