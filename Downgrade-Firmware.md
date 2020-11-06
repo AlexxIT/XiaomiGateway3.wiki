@@ -72,7 +72,7 @@ It should change 6 bytes:
 
 6. Check changes. Repeat step 3. The first line should be changed
 
-7. ???
+7. Clear nand before write
 
 `<RealTek>snwbeb 140`
 
