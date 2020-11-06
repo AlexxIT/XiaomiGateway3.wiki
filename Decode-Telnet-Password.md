@@ -18,11 +18,11 @@ Same step from [this instruction](https://github.com/AlexxIT/XiaomiGateway3/wiki
 
 2. Read boot_info to from nand to memory
 
-`<RealTek>NANDR 0xc0000 0xa0a00000 480`
+`<RealTek>snwbrecc a0000000 180 1e0`
 
 3. Display boot_info in memory
 
-`<RealTek>db 0xa0a00000 480`
+`<RealTek>db a0000000 1e0`
 
 4. Paste result in Telegram [community](https://t.me/xiaomi_gw_v3_hack) or [github](https://github.com/AlexxIT/XiaomiGateway3/issues/87)
 
