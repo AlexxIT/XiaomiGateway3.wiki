@@ -32,9 +32,11 @@ If you have bad firmware from the factory - this method does not work.
 
 3. Power gateway with build-in USB power
 
-4. Remove TP17/GND wire after `<realtek>` shows in console.
+4. Remove TP17/GND wire after `<RealTek>` shows in console.
 
 ## Switch boot to old firmware
+
+**Attention:** ALWAYS keep all UART logs and/or backups!
 
 1. Enable flash
 
