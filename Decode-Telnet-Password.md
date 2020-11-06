@@ -10,7 +10,7 @@ Same step from [this instruction](https://github.com/AlexxIT/XiaomiGateway3/wiki
 
 Same step from [this instruction](https://github.com/AlexxIT/XiaomiGateway3/wiki/Downgrade-Firmware#go-to-bootloader).
 
-## Read boot_info
+## Read factory
 
 1. Enable flash
 
