@@ -10,7 +10,7 @@ If you have bad firmware from the factory - this method does not work.
 
 <img src="https://user-images.githubusercontent.com/511909/98269111-6da8b980-1f9e-11eb-82ef-d435a900edf1.jpg" width="640">
 
-2. Solder **USB UART** adapter (GND to GND, RX to TX, TX to RX)
+2. Solder [USB UART](https://www.google.com/search?q=usb-uart) adapter (GND to GND, RX to TX, TX to RX)
 
 <img src="https://user-images.githubusercontent.com/511909/98268507-a8f6b880-1f9d-11eb-80f6-3ae2bee27c5e.png" width="640">
 
