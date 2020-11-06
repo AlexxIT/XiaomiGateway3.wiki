@@ -44,7 +44,7 @@ If you have bad firmware from the factory - this method does not work.
 
 2. Read boot_info to from nand to memory
 
-   `<RealTek>snwbrecc a0000000 140 40`
+   `<RealTek>snwbrecc a0000000 140 800`
 
 3. Display boot_info in memory
 
@@ -80,7 +80,7 @@ If you have bad firmware from the factory - this method does not work.
 
 8. Write boot_info from memory to nand
 
-   `<RealTek>snwbwecc a0000000 140 40`
+   `<RealTek>snwbwecc a0000000 140 800`
 
 9. Reboot gateway (power off/on)
 
