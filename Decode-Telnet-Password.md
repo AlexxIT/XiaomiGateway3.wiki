@@ -16,11 +16,11 @@ Same step from [this instruction](https://github.com/AlexxIT/XiaomiGateway3/wiki
 
 `<RealTek>snwbi`
 
-2. Read boot_info to from nand to memory
+2. Read factory from nand to memory
 
 `<RealTek>snwbrecc a0000000 180 1e0`
 
-3. Display boot_info in memory
+3. Display factory in memory
 
 `<RealTek>db a0000000 1e0`
 
