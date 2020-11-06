@@ -16,6 +16,8 @@ If you have bad firmware from the factory - this method does not work.
 
 3. Connect adapter to USB. UART setting: 38400 8n1, disable flow control (rts/cts)
 
+![](https://user-images.githubusercontent.com/511909/98331078-d6c71600-200c-11eb-8a18-592237dd2b62.png)
+
 4. Power gateway with build-in USB power
 
 5. Сheck if boot is OK and there are no artifacts in console. If there are artifacts - check the wires, change the USB UART.
