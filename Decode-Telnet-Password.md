@@ -14,15 +14,15 @@ Same step from [this instruction](https://github.com/AlexxIT/XiaomiGateway3/wiki
 
 1. Enable flash
 
-`<RealTek>snwbi`
+   `<RealTek>snwbi`
 
 2. Read factory from nand to memory
 
-`<RealTek>snwbrecc a0000000 180 1e0`
+   `<RealTek>snwbrecc a0000000 180 1e0`
 
 3. Display factory in memory
 
-`<RealTek>db a0000000 1e0`
+   `<RealTek>db a0000000 1e0`
 
 4. Paste result in Telegram [community](https://t.me/xiaomi_gw_v3_hack) or [github](https://github.com/AlexxIT/XiaomiGateway3/issues/87)
 
