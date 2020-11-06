@@ -1,4 +1,4 @@
-Discuss [here](https://github.com/AlexxIT/XiaomiGateway3/issues/87)
+Original author in community. Discuss [here](https://github.com/AlexxIT/XiaomiGateway3/issues/87).
 
 Works if you bought a Gateway with Telnet password from the factory.
 
