@@ -42,7 +42,7 @@ If you have bad firmware from the factory - this method does not work.
 
    `<RealTek>snwbi`
 
-2. Read boot_info to from nand to memory
+2. Read boot_info from nand to memory
 
    `<RealTek>snwbrecc a0000000 140 800`
 
