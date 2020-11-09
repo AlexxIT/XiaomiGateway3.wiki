@@ -72,7 +72,7 @@ If you have bad firmware from the factory - this method does not work.
 
 5. Paste the first line value from the calculator:
 
-   `<RealTek>eb a000000 7C 91 00 00 E6 5A 00 00 00 00 00 20 EC 04 C8 CF`
+   `<RealTek>eb a000000 7C 91 00 00 E5 59 01 01 00 00 00 20 EC 04 C8 CF`
 
 6. Check changes. Repeat step 3
 
