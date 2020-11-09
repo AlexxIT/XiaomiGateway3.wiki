@@ -62,11 +62,11 @@ If you have bad firmware from the factory - this method does not work.
    A0000030: 30 35 00 00 00 00 00 FF FF FF FF FF FF FF FF FF     05..............
    ```
 
-4. Copy first line to [this calculator](https://jsfiddle.net/AlexxIT/fv51yjop):
+4. Copy data to [this calculator](https://coderus.openrepos.net/mgl3):
 
-   `7C 91 00 00 E4 58 01 01 01 01 00 20 EC 04 C8 CF`
-
-   It should change 6 bytes:
+   Scroll down to **Swapped bootinfo dump** section
+   
+   It should change 6 bytes for first line:
 
    `__ __ __ __ XX XX YY YY YY YY __ __ __ __ __ __`
 
