@@ -62,7 +62,7 @@ If you have bad firmware from the factory - this method does not work.
    A0000030: 30 35 00 00 00 00 00 FF FF FF FF FF FF FF FF FF     05..............
    ```
 
-4. Copy data to [this calculator](https://coderus.openrepos.net/mgl3).
+4. Paste result to [this form](https://coderus.openrepos.net/mgl3).
 
    Scroll down to **Swapped bootinfo dump** section
    
