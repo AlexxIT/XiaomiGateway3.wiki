@@ -24,8 +24,10 @@ Same step from [this instruction](https://github.com/AlexxIT/XiaomiGateway3/wiki
 
    `<RealTek>db a0000000 1e0`
 
-4. Paste result in Telegram [community](https://t.me/xiaomi_gw_v3_hack) or [github](https://github.com/AlexxIT/XiaomiGateway3/issues/87)
+4. Paste result to [this form](https://coderus.openrepos.net/mgl3telnet)
 
-5. Also paste gateway MAC-address (from router or Mi Home application).
+   Also paste gateway MAC-address (from router or Mi Home application).
 
-6. Wait for answer with your password for Telnet (no public algorithm for decode).
+5. Use password to enter Telnet and remove Telnet password:
+
+   `passwd -d admin` (leave blank)
