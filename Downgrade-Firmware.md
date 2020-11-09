@@ -70,7 +70,7 @@ If you have bad firmware from the factory - this method does not work.
 
    `A0000000: __ __ __ __ XX XX __ __ YY YY __ __ __ __ __ __`
 
-5. Enter first command from **Bootinfo patch commands** section:
+5. Copy first command from **Bootinfo patch commands** section:
 
    `<RealTek>eb A0000000 7C 91 00 00 E5 59 01 01 00 00 00 20 EC 04 C8 CF`
 
