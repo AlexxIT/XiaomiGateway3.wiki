@@ -1,4 +1,4 @@
-Original author [@serrj-sv](https://github.com/serrj-sv) and community. Discuss [here](https://github.com/AlexxIT/XiaomiGateway3/issues/87).
+Original author [@serrj-sv](https://github.com/serrj-sv), [@CODeRUS](https://github.com/CODeRUS) and community. Discuss [here](https://github.com/AlexxIT/XiaomiGateway3/issues/87).
 
 Gateway keeps the previous firmware before the update and you can be loaded from it.  
 If you update twice to a bad firmware, this method does not work.  
