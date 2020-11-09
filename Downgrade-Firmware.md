@@ -68,7 +68,7 @@ If you have bad firmware from the factory - this method does not work.
    
    It should change 4 bytes for first line:
 
-   `A0000000: __ __ __ __ XX XX YY YY __ __ __ __ __ __ __ __`
+   `A0000000: __ __ __ __ XX XX __ __ YY YY __ __ __ __ __ __`
 
 5. Paste the first line value from the calculator:
 
