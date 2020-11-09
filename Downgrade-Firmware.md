@@ -62,19 +62,21 @@ If you have bad firmware from the factory - this method does not work.
    A0000030: 30 35 00 00 00 00 00 FF FF FF FF FF FF FF FF FF     05..............
    ```
 
-4. Copy data to [this calculator](https://coderus.openrepos.net/mgl3):
+4. Copy data to [this calculator](https://coderus.openrepos.net/mgl3).
 
    Scroll down to **Swapped bootinfo dump** section
    
-   It should change 6 bytes for first line:
+   It should change 4 bytes for first line:
 
-   `__ __ __ __ XX XX YY YY YY YY __ __ __ __ __ __`
+   `A0000000: __ __ __ __ XX XX YY YY __ __ __ __ __ __ __ __`
 
-5. Paste response from calculator:
+5. Paste the first line value from the calculator:
 
    `<RealTek>eb a000000 7C 91 00 00 E6 5A 00 00 00 00 00 20 EC 04 C8 CF`
 
-6. Check changes. Repeat step 3. The first line should be changed
+6. Check changes. Repeat step 3
+
+   All lines must match **Swapped bootinfo dump** section from the calculator!
 
 7. Clear nand before write
 
