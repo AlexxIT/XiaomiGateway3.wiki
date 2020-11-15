@@ -1,5 +1,9 @@
-If you had good firmware and you accidentally upgraded to a bad one: [Downgrade Firmware](https://github.com/AlexxIT/XiaomiGateway3/wiki/Downgrade-Firmware)
+# Main method
 
-If you bought bad firmware from the factory: [Decode Telnet Password](https://github.com/AlexxIT/XiaomiGateway3/wiki/Decode-Telnet-Password)
+In any situation you can - [Flash latest custom firmware](https://github.com/serrj-sv/lumi.gateway.mgl03/tree/main/uart_recovery)
 
-In other situations: **Flash new Firmware** (no instruction yet)
+# Other options
+
+If you had good firmware and you accidentally upgraded to a bad one - [Downgrade firmware](https://github.com/AlexxIT/XiaomiGateway3/wiki/Downgrade-Firmware)
+
+If you bought bad firmware from the factory - [Decode telnet password](https://github.com/AlexxIT/XiaomiGateway3/wiki/Decode-Telnet-Password)
