@@ -26,15 +26,15 @@ If you have bad firmware from the factory - this method does not work.
 
 1. Turn off gateway power
 
-2. Connect TP17 to ground (example USB case)
+2. Hold letter `u` on your keyboard in UART console.
 
-   **Don't solder TP17**. It may brake UART data.
+3. When `<RealTek>` appears enter two commands:
 
-   <img src="https://user-images.githubusercontent.com/511909/98276900-b749d200-1fa7-11eb-882d-4215f60a0838.png" width="640">
+   `dbgmsg 9`
 
-3. Power gateway with build-in USB power
+   and
 
-4. Remove TP17/GND wire after `<RealTek>` shows in console.
+   `ri 0 1 1`
 
 ## Switch boot to old firmware
 
