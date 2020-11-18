@@ -6,6 +6,10 @@ If you have bad firmware from the factory - this method does not work.
 
 ## Solder UART
 
+- UART adapter MUST be in 3.3V mode. The Gateway board is 5V intolerant
+- Do not feed VCC from UART to Board. Use stock external power supply and micro-USB cable
+- Do NOT touch any other test points (like TP16, TP17, etc), this is NOT NEEDED
+
 1. Open Gateway
 
    <img src="https://user-images.githubusercontent.com/511909/98269111-6da8b980-1f9e-11eb-82ef-d435a900edf1.jpg" width="640">
