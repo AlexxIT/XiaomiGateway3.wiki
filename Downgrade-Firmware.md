@@ -26,7 +26,7 @@ If you have bad firmware from the factory - this method does not work.
 
 1. Turn off gateway power
 
-2. Hold letter `u` on your keyboard in UART console.
+2. Hold letter `u` on your keyboard in UART console
 
 3. When `<RealTek>` appears enter two commands:
 
