@@ -28,7 +28,7 @@ If you have bad firmware from the factory - this method does not work.
 
 2. Hold letter `u` on your keyboard in UART console and turn on gateway
 
-3. When `<RealTek>` appears enter two commands:
+3. When `<RealTek>` appears release letter `u` and enter two commands:
 
    `dbgmsg 9`
 
