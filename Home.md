@@ -6,7 +6,9 @@ Gateway with **any firmware** can be [flashed to latest custom firmware](https:/
 
 If you accidentally updated from **v1.4.6_0030 and lower** to any firmware - [downgrade firmware](https://github.com/AlexxIT/XiaomiGateway3/wiki/Downgrade-Firmware)
 
-If you bought gateway with **v1.4.6_0043** firmware - [decode telnet password](https://github.com/AlexxIT/XiaomiGateway3/wiki/Decode-Telnet-Password)
+If you bought gateway with **v1.4.6_0043** firmware (2020.10 on the box) - [decode telnet password](https://github.com/AlexxIT/XiaomiGateway3/wiki/Decode-Telnet-Password)
+
+If you bought gateway with **v1.4.7_0063** firmware (2020.11 on the box) - only main method suits for you
 
 ## Useful links
 
