@@ -28,6 +28,12 @@ Same step from [this instruction](https://github.com/AlexxIT/XiaomiGateway3/wiki
 
    Also paste gateway MAC-address (from router or Mi Home application).
 
-5. Use password to enter Telnet and remove Telnet password:
+5. Setup Home Assistant component - it will open Telnet on gateway.
+
+6. Enter gateway Telnet from your PC
+
+   `telnet 192.168.1.123`, use `admin` for username and decoded password from step 4
+
+7. Remove Telnet password:
 
    `passwd -d admin` (leave blank)
