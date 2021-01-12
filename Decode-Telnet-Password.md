@@ -28,7 +28,13 @@ Same step from [this instruction](https://github.com/AlexxIT/XiaomiGateway3/wiki
 
    Also paste gateway MAC-address (from router or Mi Home application).
 
-5. Setup Home Assistant component - it will open Telnet on gateway.
+5. Setup Home Assistant [component](https://github.com/AlexxIT/XiaomiGateway3#config) - it will open Telnet on gateway.
+
+   Or use any miio client:
+
+   ```
+   php miio-cli.php --ip 192.168.1.123 --token 7766634c72хххххххх50743165 --sendcmd '{"id":0,"method":"enable_telnet_service", "params":[]}'
+   ```
 
 6. Enter gateway Telnet from your PC
 
