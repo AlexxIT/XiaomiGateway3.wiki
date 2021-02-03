@@ -2,7 +2,7 @@
 
 Gateway with **any firmware** can be [flashed to custom firmware](https://github.com/serrj-sv/lumi.gateway.mgl03/tree/main/uart_recovery).
 
-Recommended version [custom/mgl03_1.4.6_0012](https://github.com/serrj-sv/lumi.gateway.mgl03/tree/main/firmware/custom/mgl03_1.4.6_0012_mod20201223). And that's why:
+Recommended version [custom/mgl03_1.4.6_0012](https://github.com/serrj-sv/lumi.gateway.mgl03/tree/main/firmware/custom/mgl03_1.4.6_0012_mod20210127). And that's why:
 - custom can remove telnet password, stock version - can't
 - custom has fix for offline BLE
 - v1.4.6 is more stable than v1.4.7
