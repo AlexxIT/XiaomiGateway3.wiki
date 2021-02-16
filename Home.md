@@ -8,6 +8,8 @@ Recommended version [custom/mgl03_1.4.6_0012](https://github.com/serrj-sv/lumi.g
 - v1.4.6 is more stable than v1.4.7
 - for now I'm developing and testing component on v1.4.6
 
+Article about flashing in [Russian](https://simple-ha.ru/posts/261) language and [Google Translate](https://translate.google.com/translate?sl=ru&tl=en&u=https://simple-ha.ru/posts/261).
+
 ## Other options
 
 If you accidentally updated from **v1.4.6_0030 and lower** to any firmware - [downgrade firmware](https://github.com/AlexxIT/XiaomiGateway3/wiki/Downgrade-Firmware)
