@@ -1,22 +1,7 @@
-## Main method
-
-Gateway with **any firmware** can be [flashed to custom firmware](https://github.com/serrj-sv/lumi.gateway.mgl03/tree/main/uart_recovery).
-
-Recommended version [custom/mgl03_1.4.6_0012](https://github.com/serrj-sv/lumi.gateway.mgl03/tree/main/firmware/custom/mgl03_1.4.6_0012_mod20210127). And that's why:
-- custom can remove telnet password, stock version - can't
-- custom has fix for offline BLE
-- v1.4.6 is more stable than v1.4.7
-- for now I'm developing and testing component on v1.4.6
+- Gateway with **any firmware** can be [flashed to custom firmware](https://github.com/serrj-sv/lumi.gateway.mgl03/tree/main/uart_recovery) via UART
+- Gateway with **any firmware** can be [updated to custom firmware](https://github.com/serrj-sv/lumi.gateway.mgl03/tree/main/firmware) via Telnet
 
 Article about flashing in [Russian](https://simple-ha.ru/posts/261) language and [Google Translate](https://translate.google.com/translate?sl=ru&tl=en&u=https://simple-ha.ru/posts/261).
-
-## Other options
-
-If you accidentally updated from **v1.4.6_0030 and lower** to any firmware - [downgrade firmware](https://github.com/AlexxIT/XiaomiGateway3/wiki/Downgrade-Firmware)
-
-If you bought gateway with **v1.4.6_0043** firmware (2020.10 on the box) - [decode telnet password](https://github.com/AlexxIT/XiaomiGateway3/wiki/Decode-Telnet-Password)
-
-If you bought gateway with **v1.4.7_0063** firmware (2020.11 on the box) - only main method suits for you
 
 ## Useful links
 
