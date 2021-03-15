@@ -1,5 +1,5 @@
 - Gateway with **any firmware** can be [flashed to custom firmware](https://github.com/serrj-sv/lumi.gateway.mgl03/tree/main/uart_recovery) via UART
-- Gateway with **any firmware** can be [updated to custom firmware](https://github.com/serrj-sv/lumi.gateway.mgl03/tree/main/firmware) via Telnet
+- Gateway with **any firmware** can be [updated to custom firmware](https://github.com/zvldz/mgl03_fw/tree/main/firmware) via Telnet
 
 Article about flashing in [Russian](https://simple-ha.ru/posts/261) language and [Google Translate](https://translate.google.com/translate?sl=ru&tl=en&u=https://simple-ha.ru/posts/261).
 
