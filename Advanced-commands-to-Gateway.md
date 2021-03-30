@@ -1,4 +1,4 @@
-## Reboot Gateway
+All commands executed with `remote.send_command` service (Developer Tools > Services):
 
 ```yaml
 script:
@@ -8,6 +8,12 @@ script:
       entity_id: remote.0x0123456789abcdef_pair  # change to your gateway
       data:
         command: reboot
+```
+
+## Reboot Gateway
+
+```yaml
+command: reboot
 ```
 
 ## Change Zigbee channel
