@@ -37,3 +37,9 @@ After running this command, a file should appear in the HA configuration folder:
 ```yaml
 command: dump
 ```
+
+## Run FTP server
+
+```yaml
+command: ftp  # user guest without password
+```
