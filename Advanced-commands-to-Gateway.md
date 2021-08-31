@@ -12,6 +12,8 @@ script:
 
 ## Update Zigbee device firmware
 
+**Works only on latest master version**
+
 You can check update progress in device page (firmware attribute).
 
 ```yaml
