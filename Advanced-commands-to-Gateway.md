@@ -10,6 +10,15 @@ script:
         command: reboot
 ```
 
+## Update Zigbee device firmware
+
+```yaml
+command: ota
+device: 158d000829daf55  # change to your device IEEE without leading zeros
+```
+
+Thanks to [zigbee2mqtt](https://www.zigbee2mqtt.io/) project! You can check available firmwares [here](https://github.com/Koenkk/zigbee-OTA/blob/master/index.json).
+
 ## Send raw miio command
 
 **Works only on latest master version**
@@ -19,18 +28,6 @@ script:
 
 ```yaml
 command: miio {"method":"miIO.info"}
-```
-
-### Update Zigbee device firmware
-
-1. Change `did` to your zigbee device IEEE number, example: `switch.0x158d000829daf55_switch` => `lumi.158d000829daf55`
-2. Change OTA link to your device model:
-   - find zigbee model in device page, example `ZNCZ02LM` => `lumi.plug`
-   - find OTA link [here](https://github.com/Koenkk/zigbee-OTA/blob/master/index.json), thanks to [zigbee2mqtt](https://www.zigbee2mqtt.io/) project!
-   - change host in link: `github.com` => `raw.githubusercontent.com`
-
-```yaml
-command: miio {"method":"miIO.subdev_ota","params":{"did":"lumi.158d000829daf55","subdev_url":"https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Xiaomi/OTA_lumi.plug_V90_20191220_E2AB53.20200106152408.ota"}}
 ```
 
 ### Set Aqara Bulb power-off memory
