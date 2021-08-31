@@ -25,8 +25,8 @@ command: miio {"method":"miIO.info"}
 
 1. Change `did` to your zigbee device IEEE number, example: `switch.0x158d000829daf55_switch` => `lumi.158d000829daf55`
 2. Change OTA link to your device model:
-   - find model in device page, example `ZNCZ02LM` => `lumi.plug`
-   - find link [here](https://github.com/Koenkk/zigbee-OTA/blob/master/index.json), thanks to [zigbee2mqtt](https://www.zigbee2mqtt.io/) project!
+   - find zigbee model in device page, example `ZNCZ02LM` => `lumi.plug`
+   - find OTA link [here](https://github.com/Koenkk/zigbee-OTA/blob/master/index.json), thanks to [zigbee2mqtt](https://www.zigbee2mqtt.io/) project!
    - change host in link: `github.com` => `raw.githubusercontent.com`
 
 ```yaml
