@@ -12,6 +12,8 @@ script:
 
 ## Update Zigbee device firmware
 
+You can check update progress in device page (firmware attribute).
+
 ```yaml
 command: ota
 device: 158d000829daf55  # change to your device IEEE without leading zeros
