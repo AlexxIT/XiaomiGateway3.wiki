@@ -10,6 +10,29 @@ script:
         command: reboot
 ```
 
+## Send raw miio command
+
+**Works only on latest master version**
+
+- Command result will be in Hass Notifications
+- You don't need to send `"id":123` or `"params":[]` - the component will insert them automatically
+
+```yaml
+command: miio {"method":"miIO.info"}
+```
+
+### Update Zigbee device firmware
+
+1. Change `did` to your zigbee device IEEE number, example: `switch.0x158d000829daf55_switch` => `lumi.158d000829daf55`
+2. Change OTA link to your device model:
+   - find model in device page, example `ZNCZ02LM` => `lumi.plug`
+   - find link [here](https://github.com/Koenkk/zigbee-OTA/blob/master/index.json), thanks to [zigbee2mqtt](https://www.zigbee2mqtt.io/) project!
+   - change host in link: `github.com` => `raw.githubusercontent.com`
+
+```yaml
+command: miio {"method":"miIO.subdev_ota","params":{"did":"lumi.158d000829daf55","subdev_url":"https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Xiaomi/OTA_lumi.plug_V90_20191220_E2AB53.20200106152408.ota"}}
+```
+
 ## Reboot Gateway
 
 ```yaml
