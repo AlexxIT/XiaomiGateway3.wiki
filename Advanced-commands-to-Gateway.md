@@ -41,6 +41,14 @@ Change `did` to your zigbee bulb IEEE number, example: `light.0x158d000829daf55_
 command: miio {"method":"set_device_prop","params":{"sid":"lumi.158d000829daf55","poweroff_memory":1}}
 ```
 
+### Set Aqara Relay interlock mode
+
+Change `did` to your zigbee device IEEE number, example: `switch.0x158d000829daf55_channel_1` => `lumi.158d000829daf55`
+
+```yaml
+command: miio {"method":"set_device_prop","params":{"sid":"lumi.158d000829daf55","enable_motor_mode":1}}
+```
+
 ## Reboot Gateway
 
 ```yaml
