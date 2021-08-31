@@ -33,6 +33,14 @@ command: miio {"method":"miIO.info"}
 command: miio {"method":"miIO.subdev_ota","params":{"did":"lumi.158d000829daf55","subdev_url":"https://raw.githubusercontent.com/Koenkk/zigbee-OTA/master/images/Xiaomi/OTA_lumi.plug_V90_20191220_E2AB53.20200106152408.ota"}}
 ```
 
+### Set Aqara Bulb power-off memory
+
+Change `did` to your zigbee bulb IEEE number, example: `light.0x158d000829daf55_light` => `lumi.158d000829daf55`
+
+```yaml
+command: miio {"method":"set_device_prop","params":{"sid":"lumi.158d000829daf55","poweroff_memory":1}}
+```
+
 ## Reboot Gateway
 
 ```yaml
