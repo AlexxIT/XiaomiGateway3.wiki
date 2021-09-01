@@ -35,7 +35,7 @@ command: miio {"method":"miIO.info"}
 ### Set Aqara Bulb power-off memory
 
 - Works only on gateway firmware `v1.4.7_0063` and more, integration version `master`
-- Change `did` to your zigbee bulb IEEE number, example: `light.0x158d000829daf55_light` => `lumi.158d000829daf55`
+- Change `sid` to your zigbee bulb IEEE number, example: `light.0x158d000829daf55_light` => `lumi.158d000829daf55`
 
 ```yaml
 command: miio {"method":"set_device_prop","params":{"sid":"lumi.158d000829daf55","poweroff_memory":1}}
@@ -44,7 +44,7 @@ command: miio {"method":"set_device_prop","params":{"sid":"lumi.158d000829daf55"
 ### Set Aqara Relay interlock mode
 
 - Works only on integration version `master`
-- Change `did` to your zigbee device IEEE number, example: `switch.0x158d000829daf55_channel_1` => `lumi.158d000829daf55`
+- Change `sid` to your zigbee device IEEE number, example: `switch.0x158d000829daf55_channel_1` => `lumi.158d000829daf55`
 
 ```yaml
 command: miio {"method":"set_device_prop","params":{"sid":"lumi.158d000829daf55","enable_motor_mode":1}}
