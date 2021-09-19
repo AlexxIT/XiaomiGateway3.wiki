@@ -56,7 +56,7 @@ command: miio {"method":"set_device_prop","params":{"sid":"lumi.158d000829daf55"
 - Change `did` to your zigbee device IEEE number, example: `switch.0x158d000829daf55_channel_1` => `lumi.158d000829daf55`
 - Use `"value":1` for **Speed Mode** and `"value":2` for **Multi Function Mode**
 - use `"siid":6` for **Single Wall Button E1** and `"siid":5` for **Double Wall Button E1**
-- Fast click any button five times to enter changing mode state
+- Fast click any button five times, gateway beeps, you have 5-10 seconds for send command
 
 ```yaml
 command: miio {"method":"set_properties","params":[{"did":"lumi.158d000829daf55","siid":6,"piid":1,"value":2}]}
