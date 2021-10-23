@@ -12,7 +12,7 @@ script:
 
 ## Update Zigbee device firmware
 
-- Works only on gateway firmware `v1.4.6_0012` and more, integration version `master`
+- Works only on gateway firmware `v1.4.6_0012` and more
 - You can check update progress in device page (firmware attribute)
 
 ```yaml
@@ -24,7 +24,6 @@ Thanks to [zigbee2mqtt](https://www.zigbee2mqtt.io/) project! You can check avai
 
 ## Send raw miio command
 
-- Works only on integration version `master`
 - Command result will be in Hass Notifications
 - You don't need to send `"id":123` or `"params":[]` - the component will insert them automatically
 
@@ -34,7 +33,7 @@ command: miio {"method":"miIO.info"}
 
 ### Set Aqara Bulb power-off memory
 
-- Works only on gateway firmware `v1.4.7_0063` and more, integration version `master`
+- Works only on gateway firmware `v1.4.7_0063` and more
 - Change `sid` to your zigbee bulb IEEE number, example: `light.0x158d000829daf55_light` => `lumi.158d000829daf55`
 
 ```yaml
@@ -43,7 +42,6 @@ command: miio {"method":"set_device_prop","params":{"sid":"lumi.158d000829daf55"
 
 ### Set Aqara Relay interlock mode
 
-- Works only on integration version `master`
 - Change `sid` to your zigbee device IEEE number, example: `switch.0x158d000829daf55_channel_1` => `lumi.158d000829daf55`
 
 ```yaml
@@ -52,7 +50,6 @@ command: miio {"method":"set_device_prop","params":{"sid":"lumi.158d000829daf55"
 
 ### Change Aqara Wall Button E1 Mode
 
-- Works only on integration version `master`
 - Change `did` to your zigbee device IEEE number, example: `switch.0x158d000829daf55_channel_1` => `lumi.158d000829daf55`
 - Use `"value":1` for **Speed Mode** and `"value":2` for **Multi Function Mode**
 - use `"siid":6` for **Single Wall Button E1** and `"siid":5` for **Double Wall Button E1**
