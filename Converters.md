@@ -1,6 +1,10 @@
 All devices are described by a specification with a list of converters in [this file](https://github.com/AlexxIT/XiaomiGateway3/blob/converters/custom_components/xiaomi_gateway3/core/converters/devices.py). It has a description of how converters work.
 
-You can write you own external converter without change integration code. Just create `xiaomi_gateway3.py` file in Hass config folder.
+You can write you own external converter without change integration code. Just create `xiaomi_gateway3.py` file in Hass config folder. The first line should be:
+
+```python
+from custom_components.xiaomi_gateway3.core.converters.devices import *
+```
 
 - Devices are checked by model name: string for Zigbee device and number for BLE and Mesh devices
 - one specification can describe several models of devices as long as they do not have differences
@@ -9,6 +13,8 @@ You can write you own external converter without change integration code. Just c
 ## Xiaomi Zigbee or Mesh devices
 
 ```python
+from custom_components.xiaomi_gateway3.core.converters.devices import *
+
 DEVICES = [{
     "lumi.switch.n0agl1": ["Aqara", "Relay T1", "SSM-U01"],
     "required": [
@@ -38,6 +44,8 @@ Some tips:
 ### Simple relay
 
 ```python
+from custom_components.xiaomi_gateway3.core.converters.devices import *
+
 DEVICES = [{
     "01MINIZB": ["Sonoff", "Mini", "ZBMINI"],
     "required": [ZOnOffConv("switch", "switch")],
