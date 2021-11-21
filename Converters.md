@@ -33,7 +33,7 @@ Some tips:
    - second argument - entity type in Hass, example: `switch` or `light`
 - For multichannel devices you need add endpoint parameter, example: `ep=2`
 - Some single-channel devices don't work on the 1st endpoint, you must also add enpoint parameter
-- `ZigbeeStats` - this is a converter with already specified the attribute name and entity type
+- `ZigbeeStats`, `ZTuyaPowerOn` - this are converters with already specified the attribute name and entity type
 
 ### Simple relay
 
