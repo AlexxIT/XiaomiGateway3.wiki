@@ -2,6 +2,10 @@ All devices are described by a specification with a list of converters in [this 
 
 You can write you own external converter without change integration code. Just create `xiaomi_gateway3.py` file in Hass config folder.
 
+- Devices are checked by model name: string for Zigbee device and number for BLE and Mesh devices
+- one specification can describe several models of devices as long as they do not have differences
+- the new device is added to the top of the list, so it will have a higher priority when checking for a model match and you can override the built-in converters
+
 ## Xiaomi Zigbee or Mesh devices
 
 ```python
@@ -21,6 +25,15 @@ DEVICES = [{
 ```
 
 ## Other Zigbee devices
+
+Some tips:
+
+- `ZOnOffConv` - this is simple converter for on/off devices (relays and light)
+   - first argument - it's entity name in Hass, example: `switch`, `plug`, `outlet`, `channel_1`, etc.
+   - second argument - entity type in Hass, example: `switch` or `light`
+- For multichannel devices you need add endpoint parameter, example: `ep=2`
+- Some single-channel devices don't work on the 1st endpoint, you must also add enpoint parameter
+- `ZigbeeStats` - this is a converter with already specified the attribute name and entity type
 
 ### Simple relay
 
