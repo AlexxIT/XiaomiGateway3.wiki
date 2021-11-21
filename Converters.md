@@ -1,10 +1,6 @@
 All devices are described by a specification with a list of converters in [this file](https://github.com/AlexxIT/XiaomiGateway3/blob/converters/custom_components/xiaomi_gateway3/core/converters/devices.py). It has a description of how converters work.
 
-You can write you own external converter without change integration code. Just create `xiaomi_gateway3.py` file in Hass config folder. The first line should be:
-
-```python
-from custom_components.xiaomi_gateway3.core.converters.devices import *
-```
+You can write you own external converter without change integration code. Just create `xiaomi_gateway3.py` file in Hass config folder.
 
 - Devices are checked by model name: string for Zigbee device and number for BLE and Mesh devices
 - one specification can describe several models of devices as long as they do not have differences
@@ -56,6 +52,8 @@ DEVICES = [{
 ### Dimmer with brightness
 
 ```python
+from custom_components.xiaomi_gateway3.core.converters.devices import *
+
 DEVICES = [{
     "FNB56-ZSC01LX1.2": ["Unknown", "Dimmer", "LXZ8-02A"],
     "required": [
@@ -69,6 +67,8 @@ DEVICES = [{
 ### Relay with polling power
 
 ```python
+from custom_components.xiaomi_gateway3.core.converters.devices import *
+
 DEVICES = [{
     "TS0121": ["BlitzWolf", "Plug", "BW-SHP13"],
     "support": 5,
@@ -88,6 +88,8 @@ DEVICES = [{
 Tuya multichannel relay with optional `power_on_state`.
 
 ```python
+from custom_components.xiaomi_gateway3.core.converters.devices import *
+
 DEVICES = [{
     "TS0115": ["UseeLink", "Power Strip", "SM-SO306E"],
     "required": [
@@ -104,6 +106,8 @@ DEVICES = [{
 ### Aqara Buttons
 
 ```python
+from custom_components.xiaomi_gateway3.core.converters.devices import *
+
 class ZAqaraOppleConv(Converter):
     zigbee = "multistate_input"
     map = {0: HOLD, 1: SINGLE, 2: DOUBLE, 3: TRIPLE, 255: RELEASE}
