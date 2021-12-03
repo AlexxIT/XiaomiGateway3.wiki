@@ -13,15 +13,12 @@ from custom_components.xiaomi_gateway3.core.converters.devices import *
 
 DEVICES = [{
     "lumi.switch.n0agl1": ["Aqara", "Relay T1", "SSM-U01"],
-    "required": [
+    "spec": [
         Converter("switch", "switch", mi="2.p.1"),  # bool
         MathConv("energy", "sensor", mi="3.p.1", multiply=0.001, round=2),
         MathConv("power", "sensor", mi="3.p.2", round=2),
-    ],
-    "optional": [
-        ZigbeeStats,
-        BoolConv("led", "switch", mi="4.p.1"),  # uint8
-        MapConv("power_on_state", "select", mi="5.p.1", map={0: "off", 1: "previous"}),
+        BoolConv("led", "switch", mi="4.p.1", enabled=False),  # uint8
+        MapConv("power_on_state", "select", mi="5.p.1", map={0: "off", 1: "previous"}, enabled=False),
     ],
 }] + DEVICES
 ```
@@ -44,8 +41,7 @@ from custom_components.xiaomi_gateway3.core.converters.devices import *
 
 DEVICES = [{
     "01MINIZB": ["Sonoff", "Mini", "ZBMINI"],
-    "required": [ZOnOffConv("switch", "switch")],
-    "optional": [ZigbeeStats],
+    "spec": [ZOnOffConv("switch", "switch")]
 }] + DEVICES
 ```
 
@@ -56,11 +52,10 @@ from custom_components.xiaomi_gateway3.core.converters.devices import *
 
 DEVICES = [{
     "FNB56-ZSC01LX1.2": ["Unknown", "Dimmer", "LXZ8-02A"],
-    "required": [
+    "spec": [
         ZOnOffConv("light", "light"),
         ZBrightnessConv("brightness", parent="light"),
-    ],
-    "optional": [ZigbeeStats],
+    ]
 }] + DEVICES
 ```
 
@@ -72,13 +67,11 @@ from custom_components.xiaomi_gateway3.core.converters.devices import *
 DEVICES = [{
     "TS0121": ["BlitzWolf", "Plug", "BW-SHP13"],
     "support": 5,
-    "required": [
+    "spec": [
         ZOnOffConv("plug", "switch"),
         ZCurrent, ZPower, ZVoltagePoll,  # once per 60 seconds
-    ],
-    "optional": [
-        ZigbeeStats, ZTuyaPowerOn,
         ZEnergyConv("energy", "sensor", multiply=0.01),  # once per 5 minutes
+        ZTuyaPowerOn,
     ],
 }] + DEVICES
 ```
@@ -92,14 +85,14 @@ from custom_components.xiaomi_gateway3.core.converters.devices import *
 
 DEVICES = [{
     "TS0115": ["UseeLink", "Power Strip", "SM-SO306E"],
-    "required": [
+    "spec": [
         ZOnOffConv("channel_1", "switch", ep=1),
         ZOnOffConv("channel_2", "switch", ep=2),
         ZOnOffConv("channel_3", "switch", ep=3),
         ZOnOffConv("channel_4", "switch", ep=4),
         ZOnOffConv("usb", "switch", ep=7),
-    ],
-    "optional": [ZigbeeStats, ZTuyaPowerOn],
+        ZTuyaPowerOn,
+    ]
 }] + DEVICES
 ```
 
@@ -121,7 +114,6 @@ DEVICES = [{
     "lumi.remote.b286opcn01": ["Aqara", "Opple Two Button", "WXCJKG11LM"],
     "lumi.remote.b486opcn01": ["Aqara", "Opple Four Button", "WXCJKG12LM"],
     "lumi.remote.b686opcn01": ["Aqara", "Opple Six Button", "WXCJKG13LM"],
-    "required": [ZAqaraOppleConv("action", "sensor")],
-    "optional": [ZigbeeStats],
+    "spec": [ZAqaraOppleConv("action", "sensor")]
 }] + DEVICES
 ```
