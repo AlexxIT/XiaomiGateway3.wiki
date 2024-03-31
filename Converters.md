@@ -1,4 +1,4 @@
-All devices are described by a specification with a list of converters in [this file](https://github.com/AlexxIT/XiaomiGateway3/blob/master/custom_components/xiaomi_gateway3/core/converters/devices.py). It has a description of how converters work.
+All devices are described by a specification with a list of converters in [this file](https://github.com/AlexxIT/XiaomiGateway3/blob/master/custom_components/xiaomi_gateway3/core/devices.py). It has a description of how converters work.
 
 You can write you own external converter without change integration code. Just create `xiaomi_gateway3.py` file in Hass config folder.
 
