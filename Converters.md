@@ -14,11 +14,11 @@ from custom_components.xiaomi_gateway3.core.converters.devices import *
 DEVICES = [{
     "lumi.switch.n0agl1": ["Aqara", "Relay T1", "SSM-U01"],
     "spec": [
-        Converter("switch", "switch", mi="2.p.1"),  # bool
+        BaseConv("switch", "switch", mi="2.p.1"),  # bool
         MathConv("energy", "sensor", mi="3.p.1", multiply=0.001, round=2),
         MathConv("power", "sensor", mi="3.p.2", round=2),
-        BoolConv("led", "switch", mi="4.p.1", enabled=False),  # uint8
-        MapConv("power_on_state", "select", mi="5.p.1", map={0: "off", 1: "previous"}, enabled=False),
+        BoolConv("led", "switch", mi="4.p.1"),  # uint8
+        MapConv("power_on_state", "select", mi="5.p.1", map={0: "off", 1: "previous"}),
     ],
 }] + DEVICES
 ```
@@ -69,9 +69,11 @@ DEVICES = [{
     "support": 5,
     "spec": [
         ZOnOffConv("plug", "switch"),
-        ZCurrent, ZPower, ZVoltagePoll,  # once per 60 seconds
-        ZEnergyConv("energy", "sensor", multiply=0.01),  # once per 5 minutes
-        ZTuyaPowerOn,
+        ZVoltageConv("voltage", "sensor", entity={"poll": True}),
+        ZCurrentConv("current", "sensor", multiply=0.001),
+        ZPowerConv("power", "sensor"),
+        ZEnergyConv("energy", "sensor", multiply=0.01),
+        ZTuyaPowerOnConv("power_on_state", "select"),
     ],
 }] + DEVICES
 ```
@@ -91,29 +93,7 @@ DEVICES = [{
         ZOnOffConv("channel_3", "switch", ep=3),
         ZOnOffConv("channel_4", "switch", ep=4),
         ZOnOffConv("usb", "switch", ep=7),
-        ZTuyaPowerOn,
+        ZTuyaPowerOnConv("power_on_state", "select"),
     ]
-}] + DEVICES
-```
-
-### Aqara Buttons
-
-```python
-from custom_components.xiaomi_gateway3.core.converters.devices import *
-
-class ZAqaraOppleConv(Converter):
-    zigbee = "multistate_input"
-    map = {0: HOLD, 1: SINGLE, 2: DOUBLE, 3: TRIPLE, 255: RELEASE}
-
-    def decode(self, device: "XDevice", payload: dict, value: Any):
-        button = value["endpoint"]
-        value = self.map.get(value["present_value"], UNKNOWN)
-        payload[self.attr] = f"button_{button}_{value}"
-
-DEVICES = [{
-    "lumi.remote.b286opcn01": ["Aqara", "Opple Two Button", "WXCJKG11LM"],
-    "lumi.remote.b486opcn01": ["Aqara", "Opple Four Button", "WXCJKG12LM"],
-    "lumi.remote.b686opcn01": ["Aqara", "Opple Six Button", "WXCJKG13LM"],
-    "spec": [ZAqaraOppleConv("action", "sensor")]
 }] + DEVICES
 ```
