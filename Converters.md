@@ -9,7 +9,7 @@ You can write you own external converter without change integration code. Just c
 ## Xiaomi Zigbee or Mesh devices
 
 ```python
-from custom_components.xiaomi_gateway3.core.converters.devices import *
+from custom_components.xiaomi_gateway3.core.devices import *
 
 DEVICES = [{
     "lumi.switch.n0agl1": ["Aqara", "Relay T1", "SSM-U01"],
@@ -37,7 +37,7 @@ Some tips:
 ### Simple relay
 
 ```python
-from custom_components.xiaomi_gateway3.core.converters.devices import *
+from custom_components.xiaomi_gateway3.core.devices import *
 
 DEVICES = [{
     "01MINIZB": ["Sonoff", "Mini", "ZBMINI"],
@@ -48,7 +48,7 @@ DEVICES = [{
 ### Dimmer with brightness
 
 ```python
-from custom_components.xiaomi_gateway3.core.converters.devices import *
+from custom_components.xiaomi_gateway3.core.devices import *
 
 DEVICES = [{
     "FNB56-ZSC01LX1.2": ["Unknown", "Dimmer", "LXZ8-02A"],
@@ -62,7 +62,7 @@ DEVICES = [{
 ### Relay with polling power
 
 ```python
-from custom_components.xiaomi_gateway3.core.converters.devices import *
+from custom_components.xiaomi_gateway3.core.devices import *
 
 DEVICES = [{
     "TS0121": ["BlitzWolf", "Plug", "BW-SHP13"],
@@ -83,7 +83,7 @@ DEVICES = [{
 Tuya multichannel relay with optional `power_on_state`.
 
 ```python
-from custom_components.xiaomi_gateway3.core.converters.devices import *
+from custom_components.xiaomi_gateway3.core.devices import *
 
 DEVICES = [{
     "TS0115": ["UseeLink", "Power Strip", "SM-SO306E"],
